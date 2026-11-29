@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Titres éditoriaux (DM Serif Display) -->
+    <style name="TextAppearance.VM.Display" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/dm_serif_display</item>
+        <item name="fontFamily">@font/dm_serif_display</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textColor">@color/vm_ink</item>
+    </style>
+
+    <style name="TextAppearance.VM.Title" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/dm_serif_display</item>
+        <item name="fontFamily">@font/dm_serif_display</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/vm_ink</item>
+    </style>
+
+    <!-- Texte d'interface (DM Sans) -->
+    <style name="TextAppearance.VM.CardTitle" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/vm_ink</item>
+    </style>
+
+    <style name="TextAppearance.VM.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/vm_gray_text</item>
+    </style>
+
+    <style name="TextAppearance.VM.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/vm_gray_text</item>
+    </style>
+
+    <!-- Boutons -->
+    <style name="Widget.VM.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/dm_sans</item>
+    </style>
+
+    <style name="Widget.VM.Button.Primary" parent="Widget.VM.Button">
+        <item name="backgroundTint">@color/vm_pink</item>
+        <item name="android:textColor">@color/vm_white</item>
+    </style>
+
+    <style name="Widget.VM.Button.Secondary" parent="Widget.VM.Button">
+        <item name="backgroundTint">@color/vm_lime</item>
+        <item name="android:textColor">@color/vm_ink</item>
+    </style>
+
+    <style name="Widget.VM.Button.Soft" parent="Widget.VM.Button">
+        <item name="backgroundTint">@color/vm_pink_light</item>
+        <item name="android:textColor">@color/vm_pink</item>
+    </style>
+
+    <!-- Champs de saisie -->
+    <style name="Widget.VM.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="boxStrokeColor">@color/vm_gray_bg</item>
+        <item name="boxBackgroundColor">@color/vm_white</item>
+        <item name="hintTextColor">@color/vm_gray_text</item>
+    </style>
+
+    <style name="Widget.VM.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+    </style>
+</resources>

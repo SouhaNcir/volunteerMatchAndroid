@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="btn_event_full">Event full</string>
+    <string name="note_full">No place left. A spot opens when a volunteer cancels, or if you increase the number of places.</string>
+    <string name="attendance_locked">Attendance opens after the event ends.</string>
+
+    <string name="title_notifications">Your updates.</string>
+    <string name="cd_notifications">Notifications</string>
+
+    <string name="section_upcoming">Upcoming events</string>
+    <string name="empty_home">No upcoming events yet.\nExplore to find something good.</string>
+
+    <string name="section_growing">The good you\'re growing</string>
+    <string name="stat_published">Published events</string>
+    <string name="stat_registered">Registered volunteers</string>
+    <string name="stat_completed">Completed events</string>
+</resources>

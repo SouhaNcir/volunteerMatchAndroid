@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vm_cream"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/dev_title"
+        android:textAppearance="@style/TextAppearance.VM.Display" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/dev_subtitle"
+        android:textAppearance="@style/TextAppearance.VM.Body" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_participant_a"
+        style="@style/Widget.VM.Button.Primary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/dev_participant_a" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_participant_b"
+        style="@style/Widget.VM.Button.Primary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/dev_participant_b" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_association"
+        style="@style/Widget.VM.Button.Secondary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/dev_association" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_test_firestore"
+        style="@style/Widget.VM.Button.Soft"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/dev_test_firestore" />
+
+    <TextView
+        android:id="@+id/txt_test_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textAppearance="@style/TextAppearance.VM.Body" />
+</LinearLayout>

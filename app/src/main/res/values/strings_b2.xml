@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_my_events">My Events</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_events">Events</string>
+    <string name="nav_participants">Participants</string>
+
+    <!-- Screen titles (from the mockup) -->
+    <string name="title_home">Let\'s make today count.</string>
+    <string name="title_explore">Find your good.</string>
+    <string name="title_my_events">Your time matters.</string>
+    <string name="title_profile">Your little big impact.</string>
+    <string name="title_dashboard">Hello, changemakers.</string>
+    <string name="title_assoc_events">Your events, your impact.</string>
+    <string name="title_participants">The people behind it.</string>
+    <string name="title_assoc_profile">Our cause. Our people.</string>
+
+    <!-- Placeholder -->
+    <string name="placeholder_signed_in">Signed in as %1$s (%2$s)\nScreen coming soon.</string>
+    <string name="logout_dev">Switch user (dev)</string>
+
+    <!-- Dev login -->
+    <string name="dev_title">Developer mode</string>
+    <string name="dev_subtitle">Pick a test user. The real login will be plugged in at merge.</string>
+    <string name="dev_participant_a">Participant A (Afef)</string>
+    <string name="dev_participant_b">Participant B (Eya)</string>
+    <string name="dev_association">Association (Interact Golden Eagles)</string>
+    <string name="dev_test_firestore">Test Firestore connection</string>
+</resources>

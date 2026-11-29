@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_greeting">Hey, %s!</string>
+    <string name="subtitle_notifications">Here\'s what\'s new for you.</string>
+    <string name="mark_all_read">Mark all as read</string>
+    <string name="no_notifications">You\'re all caught up.\nNew updates will appear here.</string>
+
+    <string name="download_certificate">Download certificate</string>
+    <string name="toast_certificate_saved">Certificate saved</string>
+    <string name="err_certificate">Could not create the certificate</string>
+</resources>

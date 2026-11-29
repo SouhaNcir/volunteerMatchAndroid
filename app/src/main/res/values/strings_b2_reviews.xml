@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rate_association">Rate this association</string>
+    <string name="rate_volunteer">Rate volunteer</string>
+    <string name="edit_review">Edit my review</string>
+    <string name="review_title_association">Rate %s</string>
+    <string name="review_title_volunteer">Rate %s</string>
+    <string name="review_comment_hint">Share a few words (optional)</string>
+    <string name="review_save">Save</string>
+    <string name="review_cancel">Cancel</string>
+    <string name="review_delete">Delete</string>
+    <string name="review_pick_rating">Please choose a rating from 1 to 5</string>
+    <string name="toast_review_saved">Review saved</string>
+    <string name="toast_review_deleted">Review deleted</string>
+
+    <string name="title_reviews">What people say.</string>
+    <string name="subtitle_reviews">Reviews received by %s</string>
+    <string name="my_reviews">My reviews</string>
+    <string name="no_reviews">No reviews yet.</string>
+    <string name="review_item_meta">%1$s · %2$s</string>
+    <plurals name="review_count">
+        <item quantity="one">%d review</item>
+        <item quantity="other">%d reviews</item>
+    </plurals>
+
+    <string name="open_in_maps">Open in Google Maps ↗</string>
+</resources>

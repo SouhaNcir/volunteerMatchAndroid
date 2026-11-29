@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VolunteersMatch" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/vm_pink</item>
+        <item name="colorOnPrimary">@color/vm_white</item>
+        <item name="colorSecondary">@color/vm_lime</item>
+        <item name="colorOnSecondary">@color/vm_ink</item>
+        <item name="colorTertiary">@color/vm_blue</item>
+        <item name="colorOnTertiary">@color/vm_white</item>
+        <item name="android:colorBackground">@color/vm_cream</item>
+        <item name="colorSurface">@color/vm_cream</item>
+        <item name="colorOnSurface">@color/vm_ink</item>
+        <item name="android:windowBackground">@color/vm_cream</item>
+        <item name="android:textColor">@color/vm_ink</item>
+        <item name="android:fontFamily">@font/dm_sans</item>
+        <item name="fontFamily">@font/dm_sans</item>
+    </style>
+</resources>

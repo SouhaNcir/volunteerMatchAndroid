@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Association events list -->
+    <string name="subtitle_assoc_events">A little planning. A lot of good.</string>
+    <string name="create_event">Create Event</string>
+    <string name="no_events">No events yet.\nPublish your first opportunity with Create Event.</string>
+    <string name="registered_format">%1$d / %2$d registered</string>
+    <plurals name="spots_left">
+        <item quantity="one">%d spot left</item>
+        <item quantity="other">%d spots left</item>
+    </plurals>
+    <string name="action_edit">Edit</string>
+    <string name="action_cancel_event">Cancel event</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="status_completed">Completed</string>
+
+    <!-- Cancel dialog -->
+    <string name="dialog_cancel_event_title">Cancel this event?</string>
+    <string name="dialog_cancel_event_message">All registered volunteers will be released. This can\'t be undone.</string>
+    <string name="dialog_yes_cancel_event">Yes, cancel event</string>
+    <string name="dialog_keep_event">Keep event</string>
+
+    <!-- Toasts -->
+    <string name="toast_event_published">Event published</string>
+    <string name="toast_event_updated">Event updated</string>
+    <string name="toast_event_cancelled">Event cancelled</string>
+
+    <!-- Form -->
+    <string name="cd_back">Back</string>
+    <string name="form_label_create">CREATE SOMETHING GOOD</string>
+    <string name="form_label_edit">EDIT YOUR EVENT</string>
+    <string name="form_title_create">Make it happen.</string>
+    <string name="form_title_edit">Make it better.</string>
+    <string name="label_event_title">Event title</string>
+    <string name="hint_event_title">Beach Cleanup Day</string>
+    <string name="label_description">Description</string>
+    <string name="hint_description">Tell volunteers what to expect</string>
+    <string name="label_category">Category</string>
+    <string name="hint_category">Choose a category</string>
+    <string name="label_date">Date</string>
+    <string name="hint_date">Pick a date</string>
+    <string name="label_start_time">Start time</string>
+    <string name="label_end_time">End time</string>
+    <string name="hint_time">--:--</string>
+    <string name="label_location">Location</string>
+    <string name="hint_location">Marsa Plage, La Corniche</string>
+    <string name="label_volunteers">Volunteers needed</string>
+    <string name="hint_volunteers">20</string>
+    <string name="duration_format">Volunteer hours earned: %s</string>
+    <string name="form_visible_note">Your event will be visible to all volunteers.</string>
+    <string name="publish_event">Publish Event</string>
+    <string name="save_changes">Save changes</string>
+    <string name="pick_date_title">Select date</string>
+    <string name="pick_start_title">Select start time</string>
+    <string name="pick_end_title">Select end time</string>
+
+    <!-- Validation errors -->
+    <string name="err_title">Please enter a title</string>
+    <string name="err_category">Choose a category</string>
+    <string name="err_date">Pick a date</string>
+    <string name="err_start">Pick a start time</string>
+    <string name="err_end">Pick an end time</string>
+    <string name="err_end_before">End time must be after start time</string>
+    <string name="err_past">The event can\'t start in the past</string>
+    <string name="err_location">Enter a location</string>
+    <string name="err_places">Enter at least 1 volunteer</string>
+    <string name="err_places_min">You already have %1$d confirmed volunteers</string>
+    <string name="err_generic">Something went wrong: %1$s</string>
+</resources>

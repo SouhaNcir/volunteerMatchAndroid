@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vm_pink">#FF0066</color>
+    <color name="vm_pink_light">#FFE0EC</color>
+    <color name="vm_lime">#A8EA16</color>
+    <color name="vm_blue">#3366FF</color>
+    <color name="vm_yellow">#FFD42A</color>
+    <color name="vm_cream">#FFFEF3</color>
+    <color name="vm_ink">#252525</color>
+    <color name="vm_white">#FFFFFF</color>
+    <color name="vm_gray_text">#6B6B6B</color>
+    <color name="vm_gray_bg">#ECECE0</color>
+</resources>

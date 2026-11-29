@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="TextAppearance.VM.Label" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/vm_ink</item>
+    </style>
+
+    <style name="TextAppearance.VM.Overline" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/vm_blue</item>
+    </style>
+
+    <!-- Field: label is displayed above, hint stays a plain placeholder -->
+    <style name="Widget.VM.TextInputLayout.Field">
+        <item name="hintEnabled">false</item>
+    </style>
+
+    <style name="Widget.VM.TextInputLayoutDropdown" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="hintEnabled">false</item>
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="boxStrokeColor">@color/vm_gray_bg</item>
+        <item name="boxBackgroundColor">@color/vm_white</item>
+    </style>
+</resources>

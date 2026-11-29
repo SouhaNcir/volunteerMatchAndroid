@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Association: participants -->
+    <string name="subtitle_pick_event">Pick an event to manage its volunteers.</string>
+    <string name="no_manageable_events">No events yet.\nCreate one from the Events tab.</string>
+    <string name="label_community">YOUR COMMUNITY</string>
+    <string name="tab_requests">Requests (%d)</string>
+    <string name="tab_confirmed">Confirmed (%d)</string>
+    <string name="tab_waitlist">Waitlist (%d)</string>
+    <string name="empty_requests">No pending requests.</string>
+    <string name="empty_confirmed">No confirmed volunteers yet.</string>
+    <string name="empty_waitlist">The waiting list is empty.</string>
+    <string name="btn_accept">Accept</string>
+    <string name="btn_reject">Reject</string>
+    <string name="btn_promote">Promote</string>
+    <string name="label_attendance">Attendance</string>
+    <string name="btn_present">Present</string>
+    <string name="btn_absent">Absent</string>
+    <string name="attendance_note">Attendance unlocks volunteer hours after the event.</string>
+    <string name="hours_validated">%s validated</string>
+    <string name="toast_accepted">Volunteer confirmed</string>
+    <string name="toast_refused">Request declined</string>
+    <string name="toast_attendance_saved">Attendance saved</string>
+
+    <!-- Status labels -->
+    <string name="badge_pending">Pending</string>
+    <string name="badge_confirmed">Confirmed</string>
+    <string name="badge_rejected">Rejected</string>
+    <string name="badge_waitlist">Waiting list</string>
+    <string name="badge_completed">Completed</string>
+    <string name="badge_absent">Absent</string>
+    <string name="badge_awaiting">Awaiting validation</string>
+
+    <!-- Participant: My Events -->
+    <string name="subtitle_my_events">Every event is a little ripple of good.</string>
+    <string name="tab_upcoming">Upcoming</string>
+    <string name="tab_past">Past</string>
+    <string name="action_cancel_participation">Cancel participation</string>
+    <string name="action_view_other">View other events →</string>
+    <string name="hours_earned">%s earned</string>
+    <string name="total_hours">Total volunteer hours: %s</string>
+    <string name="empty_upcoming">No upcoming events yet.\nExplore and join something good.</string>
+    <string name="empty_past">No past participations yet.</string>
+    <string name="dialog_cant_make_it">Can\'t make it?</string>
+    <string name="dialog_cancel_participation_msg">Cancel your place at %s? This frees a spot for someone else.</string>
+    <string name="dialog_keep_place">Keep my place</string>
+    <string name="dialog_yes_cancel_participation">Yes, cancel participation</string>
+    <string name="toast_participation_cancelled">Participation cancelled</string>
+</resources>

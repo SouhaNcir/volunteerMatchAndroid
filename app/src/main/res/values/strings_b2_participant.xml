@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Explore -->
+    <string name="subtitle_explore">Opportunities around you</string>
+    <string name="hint_search">Search events or causes</string>
+    <string name="chip_all">All</string>
+    <string name="chip_environment">Environment</string>
+    <string name="chip_education">Education</string>
+    <string name="chip_health">Health</string>
+    <string name="chip_community">Community</string>
+    <string name="no_results">No events match your search.\nTry another keyword or category.</string>
+    <string name="event_full">Full · Waitlist open</string>
+
+    <!-- Event details -->
+    <string name="label_details">THE GOOD DETAILS</string>
+    <string name="by_association">by %s · View reviews ↗</string>
+    <string name="volunteers_count">%1$d / %2$d volunteers</string>
+    <string name="places_available">%1$d places available · Earn %2$s volunteer hours</string>
+    <string name="event_full_detail">Event is full · Join the waiting list</string>
+    <string name="loading">Loading…</string>
+
+    <!-- Join button states -->
+    <string name="join_event">Join this event</string>
+    <string name="join_waitlist">Join the waiting list</string>
+    <string name="state_pending">Request sent · Pending</string>
+    <string name="state_confirmed">You\'re confirmed</string>
+    <string name="state_waitlist">On the waiting list</string>
+    <string name="state_refused">Request declined</string>
+    <string name="state_event_cancelled">Event cancelled</string>
+    <string name="state_event_ended">Event ended</string>
+
+    <!-- Confirmation dialog -->
+    <string name="dialog_joined_title">You\'re on the list!</string>
+    <string name="dialog_joined_message">Your request is with %s. We\'ll let you know when it\'s confirmed.</string>
+    <string name="dialog_waitlist_message">The event is full, so you\'re on the waiting list. We\'ll let you know if a spot opens.</string>
+    <string name="dialog_view_my_events">View my events</string>
+</resources>

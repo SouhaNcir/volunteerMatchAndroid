@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1060171832567",
+    "project_id": "volunteersmatch",
+    "storage_bucket": "volunteersmatch.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1060171832567:android:4937e021a6925de08447f2",
+        "android_client_info": {
+          "package_name": "com.example.volunteersmatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOCF0avc2jQZKsjxV8GQIV8_STbfASxqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
