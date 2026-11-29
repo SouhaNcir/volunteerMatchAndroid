@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.VolunteerMatch" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Couleurs de la marque -->
+        <item name="colorPrimary">@color/pink</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/lime</item>
+        <item name="colorOnSecondary">@color/ink</item>
+        <item name="colorTertiary">@color/blue</item>
+        <item name="colorOnTertiary">@color/white</item>
+
+        <!-- Fonds et textes -->
+        <item name="android:colorBackground">@color/cream</item>
+        <item name="colorSurface">@color/cream</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOutline">@color/border</item>
+
+        <!-- Barres système -->
+        <item name="android:statusBarColor">@color/cream</item>
+        <item name="android:navigationBarColor">@color/cream</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+
+        <!-- Police par défaut -->
+        <item name="android:fontFamily">@font/dm_sans</item>
+        <item name="fontFamily">@font/dm_sans</item>
+    </style>
+
+    <style name="Theme.VolunteerMatch" parent="Base.Theme.VolunteerMatch" />
+
+</resources>

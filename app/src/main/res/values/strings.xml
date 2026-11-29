@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VolunteerMatch</string>
+    <string name="welcome">Welcome</string>
+
+    <!-- Écran de bienvenue (ancienne version) -->
+    <string name="app_title">Volunteer Match</string>
+    <string name="tagline">CONNECTING VOLUNTEERS &amp; ASSOCIATIONS</string>
+    <string name="img_description">Illustration of volunteers</string>
+    <string name="slogan">Small actions.</string>
+    <string name="sl">Big impact.</string>
+    <string name="subtitle">Find volunteering opportunities or create your own events.</string>
+    <string name="get_started">Get Started</string>
+    <string name="log_in">Log In</string>
+
+    <!-- Écran de bienvenue (nouvelle version avec img_2) -->
+    <string name="logo">volunteermatch</string>
+    <string name="sticker_1">GOOD THINGS HAPPEN</string>
+    <string name="sticker_2">WHEN WE\'RE TOGETHER</string>
+    <string name="title">Make a difference,\ntogether.</string>
+    <string name="welcome_subtitle">Find your people. Give your time.\nLeave the world a little better.</string>
+    <string name="footer">Free to join. Open to everyone.</string>
+
+    <!-- Barre de navigation participant -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_my_events">My Events</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Barre de navigation association -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_events">Events</string>
+    <string name="nav_participants">Participants</string>
+
+    <!-- Accessibilité -->
+    <string name="cd_back">Back</string>
+    <string name="role_eyebrow">VOLUNTEERMATCH</string>
+    <string name="btn_login">Log In</string>
+    <string name="btn_get_started">Get Started</string>
+
+    <!-- Libellés de champs communs -->
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="label_city">City</string>
+    <string name="label_account_type">Account type</string>
+    <string name="label_full_name">Full name</string>
+    <string name="label_association_name">Association name</string>
+
+    <!-- Placeholders -->
+    <string name="hint_email_login">ex. AliAli@gmail.com</string>
+    <string name="hint_email_association">ex. MSF@association.com</string>
+    <string name="hint_password">••••••••</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_association_name">ex. Médecins Sans Frontières</string>
+    <string name="hint_city">ex. Tunis, Radès</string>
+
+    <!-- Connexion -->
+    <string name="login_title">Your next good deed awaits.</string>
+    <string name="login_subtitle">Welcome back. Let\'s do some good.</string>
+    <string name="login_forgot">Forgot password?</string>
+    <string name="login_quote">Little by little,\na lot gets better.</string>
+    <string name="login_new_here">New around here?</string>
+
+    <!-- Inscription -->
+    <string name="register_title">Good starts with you.</string>
+    <string name="register_subtitle_volunteer">Create your volunteer account.</string>
+    <string name="register_subtitle_association">Create your association account.</string>
+    <string name="account_type_volunteer">Volunteer</string>
+    <string name="account_type_association">Association</string>
+    <string name="register_terms">By joining, you agree to our Terms &amp; Privacy Policy.</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="register_already_member">Already a member?</string>
+
+    <!-- Mot de passe oublié -->
+    <string name="forgot_title">Forgot your password?</string>
+    <string name="forgot_subtitle">Enter your email and we\'ll send you a link to reset it.</string>
+    <string name="btn_send_reset">Send reset link</string>
+    <!-- Choix du rôle -->
+    <string name="role_title">How will you\nmake your mark?</string>
+    <string name="role_subtitle">Two ways to be part of something good.</string>
+    <string name="role_volunteer_eyebrow">01 / GIVE YOUR TIME</string>
+    <string name="role_volunteer_title">I\'m a Volunteer.</string>
+    <string name="role_volunteer_desc">Discover causes. Meet people.\nMake an impact near you.</string>
+    <string name="role_association_eyebrow">02 / GROW YOUR CAUSE</string>
+    <string name="role_association_title">I\'m an Association.</string>
+    <string name="role_association_desc">Bring people together.\nTurn a good idea into action.</string>
+    <string name="register_already_member_community">Already part of the community?</string>
+
+    <!-- Accueil participant -->
+    <!-- Modèles de texte dynamiques (remplis par le Java) -->
+    <string name="home_greeting_format">Hey, %1$s!</string>
+    <string name="event_org_category_format">%1$s · %2$s</string>
+    <string name="event_spots_hours_format">%1$d spots left · %2$d volunteer hours</string>
+    <string name="event_row_subtitle_format">%1$s · %2$s · %3$s</string>
+    <string name="home_subtitle">Let\'s make today count.</string>
+    <string name="hint_search_deed">Find your next good deed…</string>
+    <string name="chip_environment">Environment</string>
+    <string name="chip_education">Education</string>
+    <string name="chip_health">Health</string>
+    <string name="chip_community">Community</string>
+    <string name="section_near_you">Near you</string>
+    <string name="section_picked_for_you">Picked for you</string>
+    <string name="see_all">See all</string>
+    <string name="cd_profile_photo">Profile photo</string>
+    <string name="cd_event_image">Event image</string>
+
+    <!-- Explore -->
+    <string name="explore_title">Find your good.</string>
+    <string name="explore_subtitle_format">Opportunities around %1$s</string>
+    <string name="hint_search_events">Search events or causes</string>
+    <string name="chip_all">All</string>
+    <string name="cd_filter">Filters</string>
+
+    <!-- Filtres -->
+    <string name="filters_title">Filters</string>
+    <string name="filter_date">Date</string>
+    <string name="filter_location">Location</string>
+    <string name="filter_category">Category</string>
+    <string name="filter_association">Association</string>
+    <string name="hint_filter_date">Select a date</string>
+    <string name="hint_filter_location">Any place</string>
+    <string name="hint_filter_association">Any association</string>
+    <string name="btn_apply">Apply</string>
+    <string name="btn_reset">Reset</string>
+
+    <!-- Aucun résultat -->
+    <string name="empty_title">No events found</string>
+    <string name="empty_body">Try another search or change your filters.</string>
+
+    <!-- Détail d'un événement -->
+    <string name="event_details_eyebrow">The good details</string>
+    <string name="view_association">View association</string>
+    <string name="about_event">About this event</string>
+    <string name="btn_join_event">Join this event</string>
+    <string name="cd_favorite">Favorite</string>
+
+    <!-- Modèles de texte dynamiques (remplis par le Java) -->
+    <string name="event_by_format">by %1$s</string>
+    <string name="event_date_time_format">%1$s, %2$s–%3$s</string>
+    <string name="event_spots_left_format">%1$d spots left</string>
+    <string name="event_volunteers_format">%1$d / %2$d volunteers</string>
+    <string name="event_places_hours_format">%1$d places available · Earn %2$d volunteer hours</string>
+
+    <!-- Profils : communs -->
+    <string name="btn_logout">Log out</string>
+    <string name="btn_save">Save changes</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_website">Website</string>
+    <string name="cd_change_photo">Change photo</string>
+    <string name="cd_logo">Association logo</string>
+    <string name="hint_phone">ex. 20 123 456</string>
+
+    <!-- Profil participant -->
+    <string name="profile_title_own">Your little big impact</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="label_interests">What I care about</string>
+    <string name="profile_edit_title">Edit your profile</string>
+    <string name="hint_interests">ex. Teamwork, teaching, first aid</string>
+
+    <!-- Profil association -->
+    <string name="association_title">Our cause. Our people.</string>
+    <string name="edit_association_profile">Edit association profile</string>
+    <string name="label_contact">Contact</string>
+    <string name="label_domains">Fields of action</string>
+    <string name="label_description">Description</string>
+    <string name="label_tagline">Tagline</string>
+    <string name="label_contact_email">Contact email</string>
+    <string name="hint_tagline">A short sentence about your mission</string>
+    <string name="hint_description">Tell volunteers about your association</string>
+    <string name="hint_domains">ex. Environment, Community</string>
+    <string name="hint_website">ex. www.myassociation.org</string>
+    <string name="member_since_format">Member since %1$s</string>
+
+    <!-- Associations partenaires -->
+    <string name="associations_title">Our partners.</string>
+    <string name="associations_subtitle">Associations making a difference.</string>
+    <string name="associations_empty">No associations yet.</string>
+
+    <!-- Contact -->
+    <string name="contact_title">Get in touch.</string>
+    <string name="contact_subtitle">A question or an idea? Write to us.</string>
+    <string name="label_last_name">Last name</string>
+    <string name="label_first_name">First name</string>
+    <string name="label_message">Message</string>
+    <string name="hint_last_name">Your last name</string>
+    <string name="hint_first_name">Your first name</string>
+    <string name="hint_message">Write your message here</string>
+    <string name="btn_send">Send</string>
+
+    <!-- Accueil association -->
+    <string name="assoc_home_greeting">Hello, changemakers.</string>
+
+    <!-- Écran provisoire -->
+    <string name="placeholder_body">This screen is coming soon.</string>
+
+    <!-- Liens des profils -->
+    <string name="link_partners">Partner associations</string>
+    <string name="link_contact">Contact us</string>
+
+    <string name="event_card_date_format">%1$s · %2$s–%3$s</string>
+    <!-- Messages de validation des formulaires -->
+    <string name="error_field_required">This field is required</string>
+    <string name="error_email_invalid">Enter a valid email address</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+
+    <!-- Message provisoire (supprimé quand Firebase sera branché) -->
+    <string name="toast_form_valid">Form is valid</string>
+
+    <!-- Erreurs Firebase -->
+    <string name="error_auth_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">Connection problem. Check your internet and try again.</string>
+    <string name="error_email_in_use">An account already exists with this email</string>
+    <string name="error_user_not_found">No account found with this email</string>
+    <string name="error_wrong_credentials">Incorrect email or password</string>
+    <string name="error_too_many_requests">Too many attempts. Try again later</string>
+    <string name="error_permission">You don\'t have permission to do this</string>
+
+    <!-- Connexion, inscription, mot de passe -->
+    <string name="error_no_profile">This account has no profile. Please register again.</string>
+    <string name="toast_reset_sent">If an account exists for this email, a reset link has been sent.</string>
+
+    <!-- Profils -->
+    <string name="error_profile_not_found">Profile not found</string>
+    <string name="toast_saved">Changes saved</string>
+    <string name="toast_photo_later">Profile photos will be available soon</string>
+
+</resources>

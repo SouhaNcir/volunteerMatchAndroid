@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Palette principale (page "Color & type" de Figma) -->
+    <color name="pink">#FF0066</color>
+    <color name="lime">#A8E416</color>
+    <color name="blue">#3366FF</color>
+    <color name="cream">#FFFEF3</color>
+    <color name="ink">#252525</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Teintes dérivées -->
+    <color name="ink_secondary">#6B6B66</color>
+    <color name="border">#E6E4D6</color>
+    <color name="yellow">#FFD43B</color>
+    <color name="pink_soft">#FFE0EC</color>
+    <color name="blue_soft">#E1E9FF</color>
+
+</resources>

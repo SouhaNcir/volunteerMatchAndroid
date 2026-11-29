@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_card"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <!-- DYNAMIQUE : image de l'événement -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ivExploreImage"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:background="@color/border"
+        android:contentDescription="@string/cd_event_image"
+        android:scaleType="centerCrop"
+        app:shapeAppearanceOverlay="@style/RoundedImageSmall" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- DYNAMIQUE : titre -->
+        <TextView
+            android:id="@+id/tvExploreTitle"
+            style="@style/TextBase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textStyle="bold" />
+
+        <!-- DYNAMIQUE : association -->
+        <TextView
+            android:id="@+id/tvExploreOrg"
+            style="@style/TextBase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xs"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/blue"
+            android:textSize="@dimen/text_s" />
+
+        <!-- DYNAMIQUE : date et heures -->
+        <TextView
+            android:id="@+id/tvExploreDate"
+            style="@style/TextSmall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xs"
+            android:ellipsize="end"
+            android:maxLines="1" />
+
+        <!-- DYNAMIQUE : lieu -->
+        <TextView
+            android:id="@+id/tvExploreLocation"
+            style="@style/TextSmall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- DYNAMIQUE : catégorie -->
+            <TextView
+                android:id="@+id/tvExploreCategory"
+                style="@style/TextBase"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/blue"
+                android:textSize="@dimen/text_xs"
+                android:textStyle="bold" />
+
+            <!-- DYNAMIQUE : places restantes -->
+            <TextView
+                android:id="@+id/tvExploreSpots"
+                style="@style/TextBase"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/text_xs"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

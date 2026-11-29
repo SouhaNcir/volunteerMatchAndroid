@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:id="@+id/detailEvent">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/page_margin"
+            android:paddingTop="@dimen/space_m"
+            android:paddingEnd="@dimen/page_margin"
+            android:paddingBottom="@dimen/space_l">
+
+            <!-- Barre du haut : retour, surtitre, favori -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/btnBack"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:contentDescription="@string/cd_back"
+                    android:src="@drawable/ic_arrow_back"
+                    app:tint="@color/ink" />
+
+                <TextView
+                    style="@style/TextEyebrow"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_m"
+                    android:layout_weight="1"
+                    android:text="@string/event_details_eyebrow" />
+
+                <ImageView
+                    android:id="@+id/btnFavorite"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:contentDescription="@string/cd_favorite"
+                    android:src="@drawable/ic_heart"
+                    app:tint="@color/ink" />
+            </LinearLayout>
+
+            <!-- DYNAMIQUE : image principale -->
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/ivEventHero"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="@dimen/space_m"
+                android:background="@color/border"
+                android:contentDescription="@string/cd_event_image"
+                android:scaleType="centerCrop"
+                app:shapeAppearanceOverlay="@style/RoundedImageSmall" />
+
+            <!-- DYNAMIQUE : catégorie -->
+            <TextView
+                android:id="@+id/tvEventCategory"
+                style="@style/TextBase"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:background="@drawable/bg_badge_lime"
+                android:paddingStart="12dp"
+                android:paddingTop="@dimen/space_xs"
+                android:paddingEnd="12dp"
+                android:paddingBottom="@dimen/space_xs"
+                android:textSize="@dimen/text_xs"
+                android:textStyle="bold" />
+
+            <!-- DYNAMIQUE : titre -->
+            <TextView
+                android:id="@+id/tvEventTitle"
+                style="@style/TextTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s" />
+
+            <!-- Association organisatrice -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xs"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <!-- DYNAMIQUE : "by <association>" -->
+                <TextView
+                    android:id="@+id/tvEventOrganizer"
+                    style="@style/TextSmall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/tvViewAssociation"
+                    style="@style/TextLink"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_s"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:padding="@dimen/space_xs"
+                    android:text="@string/view_association"
+                    android:textColor="@color/blue" />
+            </LinearLayout>
+
+            <!-- Carte infos : date et lieu -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="@dimen/space_m">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_calendar"
+                        app:tint="@color/blue" />
+
+                    <!-- DYNAMIQUE : date et heures -->
+                    <TextView
+                        android:id="@+id/tvEventDateTime"
+                        style="@style/TextBody"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_location"
+                        app:tint="@color/blue" />
+
+                    <!-- DYNAMIQUE : lieu -->
+                    <TextView
+                        android:id="@+id/tvEventLocation"
+                        style="@style/TextBody"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Description -->
+            <TextView
+                style="@style/TextHeading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:text="@string/about_event" />
+
+            <!-- DYNAMIQUE : description -->
+            <TextView
+                android:id="@+id/tvEventDescription"
+                style="@style/TextSmall"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s" />
+
+            <!-- Bandeau lime : bénévoles et places -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:background="@drawable/bg_role_card_lime"
+                android:orientation="vertical"
+                android:padding="@dimen/space_m">
+
+                <!-- DYNAMIQUE : "<inscrits> / <total> volunteers" -->
+                <TextView
+                    android:id="@+id/tvVolunteersCount"
+                    style="@style/TextBase"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/text_l"
+                    android:textStyle="bold" />
+
+                <!-- DYNAMIQUE : places disponibles · heures de bénévolat -->
+                <TextView
+                    android:id="@+id/tvPlacesInfo"
+                    style="@style/TextBase"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xs"
+                    android:textSize="@dimen/text_s" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/border" />
+
+    <!-- Bouton fixe en bas -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/space_m">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnJoinEvent"
+            style="@style/ButtonPrimary"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/control_height"
+            android:text="@string/btn_join_event" />
+    </FrameLayout>
+
+</LinearLayout>

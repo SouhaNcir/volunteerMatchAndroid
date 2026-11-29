@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    android:id="@+id/editParticipant">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/page_margin"
+        android:paddingTop="@dimen/space_m"
+        android:paddingEnd="@dimen/page_margin"
+        android:paddingBottom="@dimen/space_l">
+
+        <!-- Barre du haut -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="@string/cd_back"
+                android:src="@drawable/ic_arrow_back"
+                app:tint="@color/ink" />
+
+            <TextView
+                style="@style/TextEyebrow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_m"
+                android:text="@string/role_eyebrow" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/TextTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_l"
+            android:text="@string/profile_edit_title" />
+
+        <!-- Photo + badge appareil photo -->
+        <FrameLayout
+            android:id="@+id/btnChangePhoto"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/space_l"
+            android:clickable="true"
+            android:contentDescription="@string/cd_change_photo"
+            android:focusable="true">
+
+            <!-- DYNAMIQUE : photo actuelle / nouvelle photo -->
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/ivEditPhoto"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:background="@color/border"
+                android:contentDescription="@string/cd_profile_photo"
+                android:scaleType="centerCrop"
+                app:shapeAppearanceOverlay="@style/CircleImage"
+                app:strokeColor="@color/white"
+                app:strokeWidth="2dp" />
+
+            <FrameLayout
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="bottom|end"
+                android:background="@drawable/bg_dot_pink">
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_camera"
+                    app:tint="@color/white" />
+            </FrameLayout>
+        </FrameLayout>
+
+        <!-- Nom complet -->
+        <TextView
+            style="@style/TextLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_l"
+            android:text="@string/label_full_name" />
+
+        <EditText
+            android:id="@+id/etFullName"
+            style="@style/InputField"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/control_height"
+            android:layout_marginTop="@dimen/space_s"
+            android:hint="@string/hint_full_name"
+            android:importantForAutofill="no"
+            android:inputType="textPersonName" />
+
+        <!-- Téléphone -->
+        <TextView
+            style="@style/TextLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_m"
+            android:text="@string/label_phone" />
+
+        <EditText
+            android:id="@+id/etPhone"
+            style="@style/InputField"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/control_height"
+            android:layout_marginTop="@dimen/space_s"
+            android:hint="@string/hint_phone"
+            android:importantForAutofill="no"
+            android:inputType="phone" />
+
+        <!-- Ville -->
+        <TextView
+            style="@style/TextLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_m"
+            android:text="@string/label_city" />
+
+        <EditText
+            android:id="@+id/etCity"
+            style="@style/InputField"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/control_height"
+            android:layout_marginTop="@dimen/space_s"
+            android:hint="@string/hint_city"
+            android:importantForAutofill="no"
+            android:inputType="textCapWords" />
+
+        <!-- Centres d'intérêt -->
+        <TextView
+            style="@style/TextLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_m"
+            android:text="@string/label_interests" />
+
+        <EditText
+            android:id="@+id/etInterests"
+            style="@style/InputField"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/control_height"
+            android:layout_marginTop="@dimen/space_s"
+            android:hint="@string/hint_interests"
+            android:importantForAutofill="no"
+            android:inputType="text" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave"
+            style="@style/ButtonPrimary"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/control_height"
+            android:layout_marginTop="@dimen/space_l"
+            android:text="@string/btn_save" />
+
+    </LinearLayout>
+</ScrollView>

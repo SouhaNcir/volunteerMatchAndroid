@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_m"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="1dp">
+
+    <!-- DYNAMIQUE : image de l'événement -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ivEventImage"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:background="@color/border"
+        android:contentDescription="@string/cd_event_image"
+        android:scaleType="centerCrop"
+        app:shapeAppearanceOverlay="@style/TopRoundedImage" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_m">
+
+        <!-- DYNAMIQUE : titre -->
+        <TextView
+            android:id="@+id/tvEventTitle"
+            style="@style/TextBase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/text_xl"
+            android:textStyle="bold" />
+
+        <!-- DYNAMIQUE : association · catégorie -->
+        <TextView
+            android:id="@+id/tvEventOrg"
+            style="@style/TextBase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xs"
+            android:textColor="@color/blue"
+            android:textSize="@dimen/text_s" />
+
+        <!-- DYNAMIQUE : date · heures -->
+        <TextView
+            android:id="@+id/tvEventDate"
+            style="@style/TextBase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:textColor="@color/ink_secondary" />
+
+        <!-- DYNAMIQUE : lieu -->
+        <TextView
+            android:id="@+id/tvEventLocation"
+            style="@style/TextBase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xs"
+            android:textColor="@color/ink_secondary" />
+
+        <!-- DYNAMIQUE : places restantes · heures de bénévolat -->
+        <TextView
+            android:id="@+id/tvEventSpots"
+            style="@style/TextBase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:textSize="@dimen/text_s"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</LinearLayout>

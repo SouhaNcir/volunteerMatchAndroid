@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet"
+    android:id="@+id/filter">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/page_margin">
+
+        <TextView
+            style="@style/TextTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/filters_title" />
+
+        <!-- Date -->
+        <TextView
+            style="@style/TextLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_l"
+            android:text="@string/filter_date" />
+
+        <!-- DYNAMIQUE : date choisie -->
+        <TextView
+            android:id="@+id/tvFilterDate"
+            style="@style/InputField"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/control_height"
+            android:layout_marginTop="@dimen/space_s"
+            android:clickable="true"
+            android:drawableEnd="@drawable/ic_calendar"
+            android:drawableTint="@color/ink_secondary"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:hint="@string/hint_filter_date" />
+
+        <!-- Lieu -->
+        <TextView
+            style="@style/TextLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_m"
+            android:text="@string/filter_location" />
+
+        <EditText
+            android:id="@+id/etFilterLocation"
+            style="@style/InputField"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/control_height"
+            android:layout_marginTop="@dimen/space_s"
+            android:hint="@string/hint_filter_location"
+            android:importantForAutofill="no"
+            android:inputType="textCapWords" />
+
+        <!-- Catégorie -->
+        <TextView
+            style="@style/TextLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_m"
+            android:text="@string/filter_category" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chipFilterEnvironment"
+                    style="@style/CategoryChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/space_s"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="@string/chip_environment" />
+
+                <TextView
+                    android:id="@+id/chipFilterEducation"
+                    style="@style/CategoryChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/space_s"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="@string/chip_education" />
+
+                <TextView
+                    android:id="@+id/chipFilterHealth"
+                    style="@style/CategoryChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/space_s"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="@string/chip_health" />
+
+                <TextView
+                    android:id="@+id/chipFilterCommunity"
+                    style="@style/CategoryChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:text="@string/chip_community" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- Association -->
+        <TextView
+            style="@style/TextLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_m"
+            android:text="@string/filter_association" />
+
+        <EditText
+            android:id="@+id/etFilterAssociation"
+            style="@style/InputField"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/control_height"
+            android:layout_marginTop="@dimen/space_s"
+            android:hint="@string/hint_filter_association"
+            android:importantForAutofill="no"
+            android:inputType="textCapWords" />
+
+        <!-- Boutons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_l"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnResetFilters"
+                style="@style/ButtonLink"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/control_height"
+                android:layout_marginEnd="@dimen/space_s"
+                android:layout_weight="1"
+                android:text="@string/btn_reset" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnApplyFilters"
+                style="@style/ButtonPrimary"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/control_height"
+                android:layout_weight="2"
+                android:text="@string/btn_apply" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

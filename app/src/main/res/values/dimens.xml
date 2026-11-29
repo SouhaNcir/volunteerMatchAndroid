@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Espacements (grille de 8) -->
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_s">8dp</dimen>
+    <dimen name="space_m">16dp</dimen>
+    <dimen name="space_l">24dp</dimen>
+    <dimen name="space_xl">32dp</dimen>
+
+    <!-- Mise en page -->
+    <dimen name="page_margin">24dp</dimen>
+    <dimen name="radius">16dp</dimen>
+    <dimen name="stroke">1dp</dimen>
+    <dimen name="control_height">48dp</dimen>
+    <dimen name="nav_height">64dp</dimen>
+
+    <!-- Tailles de texte -->
+    <dimen name="text_xs">10sp</dimen>
+    <dimen name="text_s">12sp</dimen>
+    <dimen name="text_m">14sp</dimen>
+    <dimen name="text_l">16sp</dimen>
+    <dimen name="text_xl">20sp</dimen>
+    <dimen name="text_xxl">24sp</dimen>
+    <dimen name="text_title">28sp</dimen>
+    <dimen name="text_display">44sp</dimen>
+
+</resources>
